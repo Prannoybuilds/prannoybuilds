@@ -1,45 +1,43 @@
 <div align="center">
-
-<img src="./header.svg" width="100%" alt="Prannoy Sen, Computer Science undergraduate"/>
-
-*Building thoughtfully. Learning continuously.*
-
+<img src="header.svg" width="100%" alt="Prannoy Sen: AI, software and research"/>
 </div>
 
-## ⟁ `system.profile`
+## About me
 
-```yaml
-operator : Prannoy Sen
-base     : Jaipur, India
-node     : Manipal University Jaipur
-building : [ Full Stack, Artificial Intelligence, Personal Projects ]
-training : [ Machine Learning, Deep Learning ]
-protocol : one project at a time
-```
+I'm a Computer Science undergraduate at **Manipal University Jaipur**, exploring the intersection of AI, machine learning and software engineering. I enjoy building end-to-end systems that turn data and research into useful software.
 
-<a href="https://github.com/Prannoybuilds/AI-PDF-Printer"><img src="./mission.svg" width="100%" alt="AI-PDF-Printer: converts dark-theme PDFs into printer-friendly ones with Python and OpenCV"/></a>
+- **Focus:** applied ML, deep learning, agentic AI, retrieval-augmented generation and full-stack engineering.
+- **Research interests:** trustworthy AI, explainability, geospatial intelligence and intelligent decision systems.
+- **Community:** Research & Development, IEEE CIS MUJ · Open-source contributor.
 
-<img src="./core.svg" width="100%" alt="Tech core: Python, Java, C++, C, React, Next.js, Node.js, Express, JavaScript, PHP, MySQL, PL/SQL, Ollama, Git, GitHub, VS Code, HTML, CSS"/>
-
-## ⟁ `telemetry`
+## Selected projects
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Prannoybuilds&show_icons=true&hide_border=true&bg_color=03040d&title_color=22d3ee&icon_color=c084fc&text_color=e2e8f0" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prannoybuilds&layout=compact&hide_border=true&bg_color=03040d&title_color=22d3ee&text_color=e2e8f0" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=Prannoybuilds&hide_border=true&background=070B18&ring=22D3EE&fire=C084FC&currStreakLabel=22D3EE&sideLabels=E2E8F0&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=94A3B8" alt="Contribution streak"/>
-
+  <a href="https://github.com/Prannoybuilds/FORENSIX"><img width="32%" src="assets/forensix.svg" alt="FORENSIX: evidence-grounded incident analysis with five AI agents" /></a>
+  <a href="https://github.com/Prannoybuilds/CINETREE"><img width="32%" src="assets/cinetree.svg" alt="CINETREE: movie regression and classification with decision trees and XGBoost" /></a>
+  <a href="https://github.com/Prannoybuilds/AI-PDF-Printer"><img width="32%" src="assets/pdf-printer.svg" alt="AI-PDF-Printer: transform dark PDFs into printer-friendly documents" /></a>
 </div>
 
-## ⟁ `open.channel`
+<div align="center"><a href="https://github.com/Prannoybuilds?tab=repositories"><b>View all repositories ↗</b></a></div>
 
-<!-- Add your links, then remove these comment markers:
-[LinkedIn](https://linkedin.com/in/YOUR_ID) · [Email](mailto:YOU@example.com)
--->
+## Engineering toolbox
+
+<img src="core.svg" width="100%" alt="Tech core: Python, Java, C++, C, SQL, scikit-learn, XGBoost, Pandas, NumPy, OpenCV, LLMs, RAG, CrewAI, FAISS, FastAPI, React, Next.js, Node.js, Streamlit, Express, MySQL, Ollama, Git"/>
+
+## GitHub analytics
+
+<img src="assets/telemetry.svg" width="100%" alt="GitHub analytics: public repositories, earned stars, contribution count, contribution streaks, yearly calendar and repository language breakdown." />
+
+<sub>Automatically refreshed by GitHub Actions. Contributions reflect the account's visible calendar; language share is based on repository bytes.</sub>
+
+## Contribution animation
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
+  <img src="assets/snake-dark.svg" alt="Animated snake traversing my GitHub contribution calendar." width="100%" />
+</picture>
 
 <div align="center">
-
-`> end of transmission. thanks for visiting ⭐`
-
+  <img src="assets/footer.svg" width="100%" alt="Curiosity to code to impact. Always learning, always building." />
 </div>
