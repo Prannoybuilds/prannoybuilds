@@ -1,6 +1,6 @@
 <img src="banner.svg" width="100%" alt="Prannoy Sen: AI/ML, software engineering and research. Computer Science undergraduate, Manipal University Jaipur"/>
 
-## About
+## About 
 
 I’m a Computer Science undergraduate exploring AI, machine learning and software engineering. I like building end-to-end systems that turn data and research into useful software.
 
