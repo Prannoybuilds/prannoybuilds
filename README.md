@@ -18,4 +18,4 @@ I’m a Computer Science undergraduate exploring AI, machine learning and softwa
 
 ## Contact
 
-[Email](mailto:prannoyatcollege@gmail.com) · [All repositories](https://github.com/Prannoybuilds?tab=repositories)
+[Email](mailto:prannoyatcollege@gmail.com) · [All repositories](https://github.com/Prannoybuilds?tab=repositories) 
