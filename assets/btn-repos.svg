@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<style>
+.in{animation:in .9s cubic-bezier(.2,.8,.2,1) 0.3s both}@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.orb{animation:orb 6s linear infinite}@keyframes orb{to{stroke-dashoffset:-200}}
+.p{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.25}}
+.gl{animation:gl 11s ease-in-out infinite alternate}@keyframes gl{to{transform:translateX(165px)}}
+.scan{animation:scan 7s linear infinite}@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(104px)}}
+.ar{animation:ar 1.6s ease-in-out infinite}@keyframes ar{50%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1426"/><stop offset=".6" stop-color="#060a15"/><stop offset="1" stop-color="#150e2e"/></linearGradient>
+<linearGradient id="n" x1="0" x2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#38e1ff"/><stop offset=".55" stop-color="#4f8cff"/><stop offset="1" stop-color="#9d7bff"/></linearGradient>
+<radialGradient id="rg"><stop stop-color="#4f8cff" stop-opacity=".22"/><stop offset="1" stop-color="#4f8cff" stop-opacity="0"/></radialGradient>
+<linearGradient id="sc" x2="0" y2="1"><stop stop-color="#38e1ff" stop-opacity="0"/><stop offset=".5" stop-color="#38e1ff" stop-opacity=".07"/><stop offset="1" stop-color="#38e1ff" stop-opacity="0"/></linearGradient>
+<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#4f8cff" stroke-opacity=".09"/></pattern>
+<clipPath id="c"><rect x="1" y="1" width="298" height="62" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="300" height="64" fill="url(#bg)"/><rect width="300" height="64" fill="url(#g)"/>
+<ellipse class="gl" cx="60" cy="19" rx="90" ry="90" fill="url(#rg)"/>
+<rect class="scan" width="300" height="40" fill="url(#sc)"/></g>
+<rect x="1" y="1" width="298" height="62" rx="14" fill="none" stroke="#22314f"/>
+<rect class="orb" x="1" y="1" width="298" height="62" rx="14" fill="none" stroke="url(#n)" stroke-width="2" pathLength="200" stroke-dasharray="30 170"/>
+<g class="in"><rect x="14" y="14" width="36" height="36" rx="9" fill="#9d7bff" fill-opacity=".16" stroke="#9d7bff"/><text x="32" y="38" font-size="13" fill="#9d7bff" font-weight="800" font-family="'JetBrains Mono',Consolas,monospace" text-anchor="middle">&lt;/&gt;</text><text x="62" y="29" font-size="11" fill="#8fb4ff" font-weight="400" >Explore</text><text x="62" y="48" font-size="13" fill="#eaf4ff" font-weight="700" >All my repositories</text><g class="ar"><text x="266" y="39" font-size="18" fill="#38e1ff" font-weight="700" >→</text></g></g></svg>

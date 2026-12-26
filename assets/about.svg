@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 214" width="900" height="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<style>
+.in{animation:in .9s cubic-bezier(.2,.8,.2,1) 0.15s both}@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.orb{animation:orb 6s linear infinite}@keyframes orb{to{stroke-dashoffset:-200}}
+.p{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.25}}
+.gl{animation:gl 11s ease-in-out infinite alternate}@keyframes gl{to{transform:translateX(495px)}}
+.scan{animation:scan 7s linear infinite}@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(254px)}}
+.row{animation:row .8s ease both}@keyframes row{from{opacity:0;transform:translateX(-18px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1426"/><stop offset=".6" stop-color="#060a15"/><stop offset="1" stop-color="#150e2e"/></linearGradient>
+<linearGradient id="n" x1="0" x2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#38e1ff"/><stop offset=".55" stop-color="#4f8cff"/><stop offset="1" stop-color="#9d7bff"/></linearGradient>
+<radialGradient id="rg"><stop stop-color="#4f8cff" stop-opacity=".22"/><stop offset="1" stop-color="#4f8cff" stop-opacity="0"/></radialGradient>
+<linearGradient id="sc" x2="0" y2="1"><stop stop-color="#38e1ff" stop-opacity="0"/><stop offset=".5" stop-color="#38e1ff" stop-opacity=".07"/><stop offset="1" stop-color="#38e1ff" stop-opacity="0"/></linearGradient>
+<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#4f8cff" stroke-opacity=".09"/></pattern>
+<clipPath id="c"><rect x="1" y="1" width="898" height="212" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="900" height="214" fill="url(#bg)"/><rect width="900" height="214" fill="url(#g)"/>
+<ellipse class="gl" cx="180" cy="64" rx="270" ry="171" fill="url(#rg)"/>
+<rect class="scan" width="900" height="40" fill="url(#sc)"/></g>
+<rect x="1" y="1" width="898" height="212" rx="14" fill="none" stroke="#22314f"/>
+<rect class="orb" x="1" y="1" width="898" height="212" rx="14" fill="none" stroke="url(#n)" stroke-width="2" pathLength="200" stroke-dasharray="30 170"/>
+<g class="in"><text x="30" y="38" font-size="12" fill="#c6ff4a" font-weight="700" font-family="'JetBrains Mono',Consolas,monospace" >~/about</text><text x="30" y="72" font-size="22" fill="url(#n)" font-weight="800" >Turning data and research into useful software.</text><g class="row" style="animation-delay:0.40s"><text x="30" y="108" font-size="14" fill="#b7c8e3" font-weight="400" >I'm a CS undergraduate exploring AI, machine learning and software engineering.</text></g><g class="row" style="animation-delay:0.75s"><text x="30" y="132" font-size="14" fill="#b7c8e3" font-weight="400" >I like building end-to-end systems, from the model to the interface.</text></g><g class="row" style="animation-delay:1.10s"><text x="30" y="156" font-size="14" fill="#b7c8e3" font-weight="400" >Currently diving into Machine Learning and Deep Learning.</text></g><circle class="p" cx="35" cy="188" r="4" fill="#c6ff4a"/><text x="48" y="193" font-size="13" fill="#eaf4ff" font-weight="600" >Right now: full stack development, AI, and a daily GitHub journey</text></g></svg>

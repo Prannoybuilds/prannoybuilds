@@ -1,22 +1,23 @@
-<img src="banner.svg" width="100%" alt="Prannoy Sen: AI/ML, software engineering and research. Computer Science undergraduate, Manipal University Jaipur"/>
+<img src="assets/banner.svg" width="100%" alt="Prannoy Sen: AI/ML, software engineering and research. Computer Science undergraduate, Manipal University Jaipur"/>
 
-## About 
-
-I’m a Computer Science undergraduate exploring AI, machine learning and software engineering. I like building end-to-end systems that turn data and research into useful software.
-
-
-## Featured projects
+<img src="assets/about.svg" width="100%" alt="About: CS undergraduate exploring AI, machine learning and software engineering"/>
 
 <p align="center">
-<a href="https://github.com/Prannoybuilds/FORENSIX"><img src="card-forensix.svg" width="32%" alt="FORENSIX: incident analysis with five AI agents"/></a>
-<a href="https://github.com/Prannoybuilds/CINETREE"><img src="card-cinetree.svg" width="32%" alt="CINETREE: movie regression and classification"/></a>
-<a href="https://github.com/Prannoybuilds/AI-PDF-Printer"><img src="card-pdf.svg" width="32%" alt="AI-PDF-Printer: dark PDFs to printer-friendly documents"/></a>
+<a href="https://github.com/Prannoybuilds?tab=repositories"><img src="assets/btn-repos.svg" width="34%" alt="All repositories"/></a>
+<!-- Add your email or LinkedIn link here -->
 </p>
 
-## Tech stack
+<img src="assets/work.svg" width="100%" alt="Featured work"/>
 
-<img src="stack.svg" width="100%" alt="Python, C, C++, Java, JavaScript, SQL, scikit-learn, XGBoost, Pandas, NumPy, OpenCV, LLMs, RAG, CrewAI, FAISS, Ollama, React, Next.js, Node.js, Express, FastAPI, Streamlit, MySQL, PL/SQL, Git, GitHub, VS Code"/>
+<p align="center">
+<a href="https://github.com/Prannoybuilds/FORENSIX"><img src="assets/card-forensix.svg" width="49%" alt="FORENSIX: incident analysis with five AI agents"/></a>
+<a href="https://github.com/Prannoybuilds/CINETREE"><img src="assets/card-cinetree.svg" width="49%" alt="CINETREE: movie regression and classification"/></a>
+<a href="https://github.com/Prannoybuilds/AI-PDF-Printer"><img src="assets/card-pdf.svg" width="49%" alt="AI-PDF-Printer: dark PDFs to printer-friendly documents"/></a>
+<a href="https://github.com/Prannoybuilds?tab=repositories"><img src="assets/card-more.svg" width="49%" alt="More repositories"/></a>
+</p>
 
-## Contact
+<img src="assets/stack.svg" width="100%" alt="Python, C, C++, Java, JavaScript, PHP, Perl, SQL, scikit-learn, XGBoost, Pandas, NumPy, OpenCV, RAG, CrewAI, FAISS, Ollama, React, Next.js, Node.js, Express, FastAPI, Streamlit, MySQL, PL/SQL, Git, GitHub, VS Code, Eclipse"/>
 
-[Email](mailto:prannoyatcollege@gmail.com) · [All repositories](https://github.com/Prannoybuilds?tab=repositories) 
+<img src="assets/city.svg" width="100%" alt="3D city of my contributions over the last 12 months"/>
+
+<img src="assets/fish.svg" width="100%" alt="A fish swimming through the empty days of my contribution graph"/>
