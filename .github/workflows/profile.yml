@@ -19,6 +19,8 @@ jobs:
       - run: python scripts/build.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          EXTRA_REPO: ${{ secrets.EXTRA_REPO }}
+          EXTRA_TOKEN: ${{ secrets.EXTRA_TOKEN }}
       - name: Commit changed panels
         run: |
           git config user.name "${{ github.actor }}"
