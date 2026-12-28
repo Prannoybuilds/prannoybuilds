@@ -173,12 +173,12 @@ def fish(d):
     for a,c in zip(pts,pts[1:]): cum.append(cum[-1]+math.dist(a,c))
     T = 45
     b = text(30,36,"~/fish-tank",13,LI,700,True) + text(870,36,"feeding time · every commit stays",12,"#93a9c9",extra='text-anchor="end"')
-    blues = ["#2f4a8a","#4f6fd0","#7d7bf0","#b08bff"]
+    greens = ["#1f6f5c","#2fae7a","#6fe08a","#c6ff4a"]
     top = max([c for *_,c in days]+[1])
     for w,dw,c in days:
         if c:
             x,y = pos(w,dw)
-            b += f'<rect x="{x:.1f}" y="{y:.1f}" width="11" height="11" rx="2.5" fill="{JG if d["java"].get((w,dw)) else blues[min(3,int(math.sqrt(c/top)*4))]}"/>'
+            b += f'<rect x="{x:.1f}" y="{y:.1f}" width="11" height="11" rx="2.5" fill="{greens[min(3,int(math.sqrt(c/top)*4))]}"/>'
     bursts = ""
     for i,(w,dw) in enumerate(empty):
         x,y = pos(w,dw); cx,cy = f"{x+5.5:.1f}", f"{y+5.5:.1f}"
