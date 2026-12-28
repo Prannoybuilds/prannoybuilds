@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="Prannoy Sen: AI/ML, software engineering and research. Computer Science undergraduate, Manipal University Jaipur"/>
 
 <img src="assets/about.svg" width="100%" alt="About: CS undergraduate exploring AI, machine learning and software engineering"/>
-
+ 
 <p align="center">
 <a href="https://github.com/Prannoybuilds?tab=repositories"><img src="assets/btn-repos.svg" width="34%" alt="All repositories"/></a>
 <!-- Add your email or LinkedIn link here -->
